@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="bot" viewBox="0 0 24 24">
+    <path fill="#53e4f5" d="M11 3h2v3h6v2h2v3h2v6h-2v2h-2v2H5v-2H3v-2H1v-6h2V8h2V6h6z"/>
+    <path fill="#101530" d="M5 10h14v7H5z"/>
+    <path fill="#ffeb71" d="M10 1h4v4h-4zM7 12h3v3H7zm7 0h3v3h-3z"/>
+  </symbol>
+  <symbol id="car" viewBox="0 0 24 24">
+    <path fill="#53e4f5" d="M6 4h12v2h2v4h3v9h-3v2h-4v-2H8v2H4v-2H1v-9h3V6h2z"/>
+    <path fill="#101530" d="M7 6h10v2h1v2H6V8h1zm1 9h8v2H8z"/>
+    <path fill="#ffeb71" d="M3 12h4v2H3zm14 0h4v2h-4z"/>
+  </symbol>
+  <symbol id="dice" viewBox="0 0 24 24">
+    <path fill="#ffeb71" d="M4 2h16v2h2v16h-2v2H4v-2H2V4h2z"/>
+    <path fill="#101530" d="M5 5h4v4H5zm10 0h4v4h-4zm-5 5h4v4h-4zm-5 5h4v4H5zm10 0h4v4h-4z"/>
+  </symbol>
+  <symbol id="flag" viewBox="0 0 24 24">
+    <path fill="#ff87ce" d="M2 2h3v20H2zm3 1h16v12H5z"/>
+    <path fill="#101530" d="M5 3h4v4H5zm8 0h4v4h-4zM9 7h4v4H9zm8 0h4v4h-4zM5 11h4v4H5zm8 0h4v4h-4z"/>
+  </symbol>
+  <symbol id="cards" viewBox="0 0 24 24">
+    <path fill="#53e4f5" d="M2 2h14v2H4v14H2zM6 6h15v16H6z"/>
+    <path fill="#101530" d="M8 8h11v12H8z"/>
+    <path fill="#ff87ce" d="M12 9h3v2h2v2h1v2h-1v2h-2v2h-3v-2h-2v-2H9v-2h1v-2h2z"/>
+  </symbol>
+</svg>

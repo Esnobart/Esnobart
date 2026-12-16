@@ -1,0 +1,40 @@
+.element-demo {
+  padding: clamp(16px, 2.2vw, 32px);
+  border-radius: 18px;
+  border: 1px solid #384471;
+  background: radial-gradient(ellipse at 50% 34%, #34265a, transparent 74%), #101530;
+}
+.demo-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+.demo-bar strong { font-size: 20px; letter-spacing: -.03em }
+.demo-bar span { color: #c1c3de; font-size: 15px }
+.demo-bar b { color: white; margin-left: 4px; font-variant-numeric: tabular-nums }
+.element-demo button { display: flex; justify-content: center; color: var(--cyan); font-size: 15px; border-radius: 8px }
+.element-demo button:focus-visible { outline: 3px solid white; outline-offset: 3px }
+.demo-bar button { border: 1px solid #535983; padding: 8px 14px }
+.demo-bar button:hover { background: #273057 }
+.elements { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, 1vw, 16px); padding: 26px 0 }
+.elements button {
+  color: var(--ink);
+  font-size: clamp(12px, 1.2vw, 16px);
+  flex-direction: column;
+  gap: 15px;
+  height: clamp(120px, 13vw, 178px);
+  background: linear-gradient(155deg, color-mix(in srgb, var(--ink) 16%, #10122b), #0b0f25);
+  border: 1px solid color-mix(in srgb, var(--ink) 60%, #10122b);
+  box-shadow: inset 0 0 0 4px #0c1023, 0 5px 0 #070a1e;
+}
+.elements svg { width: 48%; max-width: 60px; filter: drop-shadow(0 0 10px color-mix(in srgb, var(--ink) 25%, transparent)) }
+.elements button:enabled:hover, .elements button[data-marked=true] { border-color: var(--ink); transform: translateY(-5px); box-shadow: inset 0 0 0 2px var(--ink), 0 6px 0 #080b1c }
+.elements button:disabled { opacity: .65; cursor: default }
+.demo-hint { margin-top: 14px; color: #d8d9ef; line-height: 1.45; font-size: 15px; min-height: 2.9em }
+@media(max-width:900px) {
+  .project-hero:has(.element-demo) { grid-template-columns: 1fr; gap: 28px }
+  .elements button { font-size: 14px }
+}
+@media(max-width:360px) {
+  .elements button { font-size: 12px }
+  .demo-bar span { font-size: 13px }
+}
+@media(prefers-reduced-motion: reduce) {
+  .element-demo button { transition: none }
+}

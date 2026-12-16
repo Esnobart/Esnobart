@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 116">
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#513675"/>
+      <stop offset="1" stop-color="#141937"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 16 0 32 8 16 16Z" stroke="#9783ef" stroke-opacity=".19" stroke-width=".45" fill="none"/>
+    </pattern>
+    <path id="star" d="M-1-4h2v3h2v2H1v3h-2V1h-2v-2h2z"/>
+    <path id="tile" d="M-12 0 0-6 12 0 0 6Z" stroke="#101430" stroke-width="1.5"/>
+    <path id="pip" d="M-3-2h6v1h1v2H3v1h-6V1h-1v-2h1z"/>
+  </defs>
+  <rect width="180" height="116" fill="url(#sky)"/>
+  <rect width="180" height="116" fill="url(#grid)"/>
+  <g shape-rendering="crispEdges">
+    <g fill="#476495">
+      <use href="#tile" x="3" y="71"/><use href="#tile" x="16" y="77" fill="#53e4f5"/>
+      <use href="#tile" x="29" y="83"/><use href="#tile" x="42" y="89"/>
+      <use href="#tile" x="55" y="95" fill="#ff87ce"/><use href="#tile" x="68" y="101"/>
+      <use href="#tile" x="81" y="107"/><use href="#tile" x="94" y="113" fill="#ffeb71"/>
+      <use href="#tile" x="123" y="101"/><use href="#tile" x="136" y="95" fill="#53e4f5"/>
+      <use href="#tile" x="149" y="89"/><use href="#tile" x="162" y="83"/>
+      <use href="#tile" x="175" y="77" fill="#ff87ce"/>
+    </g>
+    <path fill="#141330" opacity=".74" d="M55 83 90 69 125 83 90 99Z"/>
+    <g transform="translate(90 51) rotate(-10)">
+      <path d="M0-38 34-21V19L0 37-34 19V-21Z" fill="#13112d" stroke="#13112d" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M0-38 34-21 0-4-34-21Z" fill="#fff5aa"/>
+      <path d="M-34-21 0-4V37L-34 19Z" fill="#ffcf54"/>
+      <path d="M34-21 0-4V37L34 19Z" fill="#f58668"/>
+      <path d="M-34-21 0-4 34-21M0-4V37" stroke="#fff192" stroke-width="2" fill="none"/>
+      <g fill="#2c1c46">
+        <use href="#pip" x="-10" y="-21"/><use href="#pip" x="10" y="-21"/>
+        <g transform="matrix(1 .52 0 1.88 -17 7)">
+          <use href="#pip" x="-8" y="-6"/><use href="#pip"/><use href="#pip" x="8" y="6"/>
+        </g>
+        <g transform="matrix(1 -.52 0 1.88 17 7)">
+          <use href="#pip" x="-8" y="-6"/><use href="#pip" y="-6" x="8"/>
+          <use href="#pip" x="-8"/><use href="#pip" x="8"/>
+          <use href="#pip" x="-8" y="6"/><use href="#pip" x="8" y="6"/>
+        </g>
+      </g>
+    </g>
+    <g fill="#53e4f5">
+      <use href="#star" x="40" y="35"/><use href="#star" x="148" y="61"/>
+      <path d="M16 48h3v3h-3zm114-36h2v2h-2zm36 22h2v2h-2zM39 66h2v2h-2z"/>
+    </g>
+    <g fill="#ff87ce">
+      <use href="#star" x="142" y="26"/><use href="#star" x="49" y="73"/>
+      <path d="M33 15h2v2h-2zm96 61h3v3h-3zm28-37h2v2h-2z"/>
+    </g>
+    <g fill="#fff2b0"><use href="#star" x="61" y="15"/><use href="#star" x="20" y="61"/><use href="#star" x="159" y="71"/></g>
+  </g>
+</svg>

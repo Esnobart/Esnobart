@@ -1,0 +1,17 @@
+{
+  "alias": "Esnobart",
+  "name": "Andrii Machula",
+  "role": "Game Developer",
+  "location": "United Kingdom",
+  "email": "machulaandrii@gmail.com",
+  "github": "https://github.com/Esnobart",
+  "intro": "I build games in Unity and Unreal Engine, with a focus on gameplay programming and interactive systems.",
+  "about": [
+    "I’m studying Computer Games Development at Anglia Ruskin University. I like figuring out how a game should feel, from the way a character lands after a jump to how a kart handles a tight corner.",
+    "My work also includes turn-based combat, enemy AI and procedural level generation. Outside of games, I build full-stack web applications."
+  ],
+  "skills": [
+    { "title": "Game Development", "icon": "game", "tools": ["Unity", "C#", "Unreal Engine 5", "C++", "Blueprints"] },
+    { "title": "Full-Stack Development", "icon": "code", "tools": ["React", "JavaScript", "Redux Toolkit", "Vite", "Node.js", "Express", ".NET", "MongoDB"] }
+  ]
+}

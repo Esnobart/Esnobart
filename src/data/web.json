@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "moonfox",
+    "title": "MoonFox",
+    "type": "Full-stack web app",
+    "logo": "./moonfox.svg",
+    "url": "https://moonfox.store/",
+    "sources": [
+      { "label": "Frontend", "url": "https://github.com/Esnobart/MoonFox_Front" },
+      { "label": "Backend", "url": "https://github.com/Esnobart/MoonFox_Back" }
+    ],
+    "description": "An online shop where artists submit products for review and shoppers browse collections by artist.",
+    "tools": ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB"],
+    "detailsHeading": "From submission to storefront",
+    "details": "Artists can submit new products and propose changes to existing listings. An administrator reviews each submission before the changes appear in the shop.",
+    "contributions": [
+      { "title": "Artist dashboard", "text": "I built the submission forms and a notification panel so artists can track decisions and filter unread updates." },
+      { "title": "Review workflow", "text": "I built the Express API and MongoDB models that keep proposed changes separate from published products until approval." }
+    ]
+  },
+  {
+    "slug": "offenbach-bot",
+    "title": "Offenbach Bot",
+    "type": "Discord bot",
+    "icon": "bot",
+    "sourceUrl": "https://github.com/Esnobart/Offenbach",
+    "status": "Development paused · Rework planned soon",
+    "description": "A multilingual Discord bot with interactive blackjack, a Magic 8 Ball and custom message commands.",
+    "tools": ["C#", ".NET 9", "NetCord"],
+    "detailsHeading": "Development plans",
+    "details": "I’ve put development on hold for now. I plan to start reworking the bot soon, keeping its existing commands and reorganising them into modules.",
+    "contributions": [
+      { "title": "Interactive blackjack", "text": "I built a blackjack game that lets players hit or stand using buttons in Discord. The bot saves game state in JSON." },
+      { "title": "Localisation", "text": "I added English, Ukrainian and Russian support for the bot’s commands." }
+    ]
+  }
+]

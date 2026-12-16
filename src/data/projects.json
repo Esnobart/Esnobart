@@ -1,0 +1,164 @@
+[
+  {
+    "title": "Vehicle Controller",
+    "type": "University project",
+    "icon": "car",
+    "description": "For a university assignment, I built a single driving controller for a sports car and a go-kart. Each vehicle uses its own settings for steering, grip and braking.",
+    "details": "I wanted the kart to feel different from the sports car without maintaining two sets of physics code. I moved the tuning into a ScriptableObject profile that each vehicle loads at startup.",
+    "tools": [
+      "Unity 6.6",
+      "C#",
+      "Input System"
+    ],
+    "slug": "vehicle-controller",
+    "url": "https://esnobart.itch.io/vehicle-controller-for-unity",
+    "linkLabel": "Download on itch.io",
+    "sourceUrl": "https://github.com/Esnobart/Vehicle-Controller-Scripts",
+    "video": "./vehicle-controller.mp4",
+    "poster": "./vehicle-controller.jpg",
+    "videoLabel": "One minute of driving on tarmac, dirt and grass, followed by a go-kart run.",
+    "facts": [
+      [
+        "My role",
+        "Gameplay programmer"
+      ],
+      [
+        "University",
+        "Anglia Ruskin University"
+      ],
+      [
+        "Platform",
+        "Windows"
+      ],
+      [
+        "Highlight",
+        "1 minute"
+      ]
+    ],
+    "overview": "Each physics tick starts with wheel contact. The controller updates the drivetrain and tyre forces in smaller steps. The driving HUD shows speed, gear and engine RPM during a run.",
+    "contributions": [
+      {
+        "title": "Wheel contact and grip",
+        "text": "I sample the road at three points along each tyre. The outer rays are shorter to follow the curve of the tread. Surface grip and wheel load then affect how much force the tyre can deliver."
+      },
+      {
+        "title": "Driver assists",
+        "text": "I added traction and stability control through engine torque and individual wheel braking. Switching between Off, Normal and Sport lets me compare their effects on the same corner."
+      },
+      {
+        "title": "Testing the suspension",
+        "text": "I wrote Unity Editor checks for weight distribution and suspension damping. One test pushes the chassis vertically and measures how it settles back to its resting height."
+      }
+    ]
+  },
+  {
+    "title": "Lucky Roll",
+    "type": "Official 2026 Unity Game Jam",
+    "icon": "dice",
+    "description": "Build a party of four and break the five chains holding the final boss. Roll your lucky number to move twice as far.",
+    "details": "I teamed up with Nikita Fatov for the seven-day Unity Game Jam. The theme was “Lucky number”. We gave each lap its own lucky roll, so even the same stretch of board could play out differently on the next pass.",
+    "tools": [
+      "Unity 6",
+      "C#",
+      "WebGL"
+    ],
+    "url": "https://nikitafatov.itch.io/lucky-roll",
+    "linkLabel": "Play on itch.io",
+    "slug": "lucky-roll",
+    "cover": "./LuckyRoll.png",
+    "imageAlt": "Lucky Roll cover featuring a pink-haired knight pointing to the Roll button.",
+    "fallbackCover": "./lucky-roll.svg",
+    "facts": [
+      [
+        "My role",
+        "Programmer"
+      ],
+      [
+        "Team",
+        "2 people"
+      ],
+      [
+        "Duration",
+        "7 days"
+      ],
+      [
+        "Platform",
+        "Browser"
+      ]
+    ],
+    "gameplay": "You start with one swordswoman. Battles play out automatically, but you decide which heroes join the party. Each lap breaks one chain. By the time the fifth chain snaps, your party has to be ready to face Death.",
+    "contributions": [
+      {
+        "title": "Reading a physical die",
+        "text": "I used Unity physics to throw the die with a random spin. Once it settles, I convert the up direction into the die’s local coordinates to find the top face. If the die rests on an edge, the game waits instead of guessing the result."
+      },
+      {
+        "title": "Saving a run",
+        "text": "I built a JSON save system that records the party’s position, completed laps and cleared tiles, along with each hero’s health and level. Players can continue from the main menu without replaying the board."
+      }
+    ],
+    "credits": "Andrii Machula — Programming · Nikita Fatov — Programming and art"
+  },
+  {
+    "title": "ForzaSim",
+    "url": "https://esnobart.itch.io/forzasim",
+    "linkLabel": "Download on itch.io",
+    "sourceUrl": "https://github.com/Esnobart/ForzaSim-UE5",
+    "video": "./forzasim.mp4",
+    "poster": "./forzasim.jpg",
+    "videoLabel": "ForzaSim gameplay showing lap timing, sector comparisons, rewind and a new personal best.",
+    "type": "Unfinished prototype",
+    "icon": "flag",
+    "description": "A racing system that breaks each lap into sectors. Drivers can compare split times to see where they gained or lost time.",
+    "details": "I built a race manager in Blueprints to track checkpoint order, record sector times and keep a lap history. The timing system tracks both the best complete lap and the fastest individual sectors.",
+    "overview": "I extended the Unreal Vehicle Template with a rewind system. Drivers can revisit a corner, inspect the car’s position and resume from a recorded frame. The GitHub repository includes selected Blueprints and a guide to the gameplay demo.",
+    "tools": [
+      "Unreal Engine 5.5",
+      "Blueprints"
+    ],
+    "slug": "forzasim"
+  },
+  {
+    "title": "Mutevolution",
+    "type": "Team project · Combat demo",
+    "icon": "cards",
+    "description": "This playable demo showcases our team's turn-based card combat system. I programmed the combat prototype and maintained the game design document for the full game.",
+    "detailsHeading": "What the demo shows",
+    "details": "You start each turn with five cards. Drag a card to play it. Unused cards stay in your hand, and the empty slots refill after the enemy acts.",
+    "gameplay": "You have three energy per turn. Fire deals 10 damage and marks the enemy. Ice then deals 20 and clears the mark. You can also save the reaction for the next turn. Play Fire and Boost together, then open with Ice for 40 damage.",
+    "url": "https://esnobart.itch.io/mutevolution-demo-shortcut",
+    "linkLabel": "Download demo on itch.io",
+    "sourceUrl": "https://github.com/Esnobart/mutevolution-demo-shortcut",
+    "demo": "elements",
+    "facts": [
+      ["My role", "Gameplay programmer"],
+      ["Platform", "Windows"],
+      ["Card types", "6"],
+      ["Energy per turn", "3"]
+    ],
+    "contributions": [
+      {
+        "title": "Game design document",
+        "text": "I maintained the team's game design document, which sets out how card combat fits into the wider game. We plan to use it as the basis for developing the full game."
+      },
+      {
+        "title": "Combat rules",
+        "text": "I kept the combat rules in a C# class that runs independently of the Unity scene. Each card stores its cost and effect in a ScriptableObject. The combat system checks the cost before changing health, energy or status effects."
+      },
+      {
+        "title": "Card interaction",
+        "text": "I built a fan layout for the hand and separated dragging a card from playing it. A successful play moves the card to the back of the draw queue."
+      },
+      {
+        "title": "Testing turn order",
+        "text": "I tested 19 cases covering combat and card rotation, including what happens when a player runs out of energy and when a boost and an elemental reaction trigger on the same attack."
+      }
+    ],
+    "tools": [
+      "Unity 6.6",
+      "C#",
+      "ScriptableObjects"
+    ],
+    "slug": "card-combat"
+  }
+]
